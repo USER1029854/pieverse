@@ -1,0 +1,4 @@
+# scratch / working directory used during assembly (not part of the deliverable)
+_work/
+__pycache__/
+*.pyc

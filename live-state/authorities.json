@@ -1,0 +1,127 @@
+{
+  "_as_of": {
+    "bsc_block": 116226412,
+    "bsc_block_timestamp": 1786862599,
+    "captured_utc": "2026-08-16"
+  },
+  "bsc_target_roles": {
+    "owner": {
+      "address": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+      "type": "Gnosis SafeL2 v1.4.1",
+      "threshold": "2 of 3",
+      "powers": [
+        "setMinter (grant/revoke mint to any address)",
+        "syncSupplyAllChains (reset cross-chain cap counter 0..MAX)",
+        "setPeer (set trusted cross-chain peer)",
+        "setDelegate (LayerZero config delegate)",
+        "setEnforcedOptions / LZ config",
+        "transferOwnership/renounceOwnership",
+        "setMsgInspector, setPreCrime"
+      ],
+      "owners": [
+        "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+        "0x07720CF13045b1DeF2Ab68f5CC2f8534bf433F61",
+        "0x48b87B0da8d15b28169728C9B888aE2641C2f1e9"
+      ],
+      "modules": [],
+      "guard": null,
+      "fallback_handler": "0xfd0732Dc9E303f09fCEf3a7388Ad10A83459Ec99"
+    },
+    "multisig": {
+      "address": "0xFA990268D84EC8C4ee792B15E607C872168482Fb",
+      "type": "Gnosis SafeL2 v1.4.1",
+      "threshold": "4 of 6",
+      "powers": [
+        "setWhitelisted (whitelist for restricted-period transfers)",
+        "setTransferAllowedTime (transfer timelock, bounded by grace period)"
+      ],
+      "owners": [
+        "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+        "0x9C99003D77715A0d96419fD683546f6c2Ce6215f",
+        "0x677082d633D65B12f69384a28B6F793d3baE4a1C",
+        "0x5F1B567E94f12D16A7997d9bd548b636A07C02d1",
+        "0x07720CF13045b1DeF2Ab68f5CC2f8534bf433F61",
+        "0x48b87B0da8d15b28169728C9B888aE2641C2f1e9"
+      ],
+      "modules": [],
+      "guard": null,
+      "fallback_handler": "0xfd0732Dc9E303f09fCEf3a7388Ad10A83459Ec99"
+    },
+    "layerzero_delegate": {
+      "address": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+      "note": "= owner Safe. Can set the OApp's LayerZero security config (libraries, DVNs, executor) directly on the endpoint."
+    },
+    "minters_current": {
+      "status": "NO standing minter among all identified principals",
+      "checked_false": [
+        "owner Safe 0xd18d",
+        "multisig Safe 0xFA99",
+        "deployer 0x7a37",
+        "ETH owner 0x1B24",
+        "signer 0x0772",
+        "signer 0x48b8"
+      ],
+      "note": "Constructor grants isMinter[deployer/initial-owner]=true; that grant has since been toggled off (mirrors the ETH side). The owner Safe can re-grant mint to ANY address at will (proven by simulation). Exhaustive enumeration of every address ever granted isMinter requires MinterUpdated logs (see UNRESOLVED)."
+    }
+  },
+  "safe_signers": {
+    "0x7a37945bF6c4a3A9454c4c808080Ba6063304590": {
+      "role": "signer on BOTH BSC safes + ETH owner safe; DEPLOYER of both twins; ETH twin 'multisig'",
+      "type": "EOA"
+    },
+    "0x07720CF13045b1DeF2Ab68f5CC2f8534bf433F61": {
+      "role": "signer on BSC owner+multisig safes AND ETH owner safe",
+      "type": "EIP-7702 delegated EOA -> 0x63c0c19a282a1B52b07dD5a65b58948A07DAE32B (MetaMask EIP7702StatelessDeleGator)"
+    },
+    "0x48b87B0da8d15b28169728C9B888aE2641C2f1e9": {
+      "role": "signer on BSC owner+multisig safes AND ETH owner safe",
+      "type": "EOA"
+    },
+    "0x9C99003D77715A0d96419fD683546f6c2Ce6215f": {
+      "role": "signer on BSC multisig safe",
+      "type": "EOA"
+    },
+    "0x677082d633D65B12f69384a28B6F793d3baE4a1C": {
+      "role": "signer on BSC multisig safe",
+      "type": "EOA"
+    },
+    "0x5F1B567E94f12D16A7997d9bd548b636A07C02d1": {
+      "role": "signer on BSC multisig safe",
+      "type": "EOA (0 BNB balance)"
+    }
+  },
+  "ethereum_twin_roles": {
+    "owner": {
+      "address": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+      "type": "Gnosis Safe v1.4.1 (non-L2)",
+      "threshold": "2 of 3",
+      "owners": [
+        "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+        "0x48b87B0da8d15b28169728C9B888aE2641C2f1e9",
+        "0x07720CF13045b1DeF2Ab68f5CC2f8534bf433F61"
+      ],
+      "note": "SAME 3 signers as the BSC owner Safe. Controls the ETH twin: can mint on ETH and bridge to BSC (burn-ETH -> mint-BSC), and reset the ETH cap."
+    },
+    "multisig": {
+      "address": "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+      "type": "EOA (the deployer)",
+      "note": "On ETH the whitelist/timelock authority is a bare EOA, not a Safe (asymmetry vs BSC)."
+    },
+    "ownership_history": [
+      {
+        "block": 23679919,
+        "event": "deploy: owner = 0x7a37 (deployer)"
+      },
+      {
+        "block": 23789421,
+        "event": "owner -> 0x1B24 Safe"
+      }
+    ],
+    "minter_history": [
+      {
+        "block": 23847050,
+        "event": "isMinter[0x7a37] set FALSE (revoked)"
+      }
+    ]
+  }
+}

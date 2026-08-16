@@ -1,0 +1,45 @@
+{
+  "_as_of": {
+    "bsc_block": 116226412,
+    "bsc_block_timestamp": 1786862599,
+    "captured_utc": "2026-08-16"
+  },
+  "target_bsc": {
+    "address": "0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9",
+    "name": "Pieverse Token",
+    "symbol": "PIEVERSE",
+    "decimals": 18,
+    "totalSupply_BSC": 90724345.4702,
+    "MAX_SUPPLY": 1000000000.0,
+    "supplyAllChains_counter": 990165658.942,
+    "supplyAllChains_pct_of_cap": 99.02,
+    "remaining_mintable_under_current_counter": 9834341.058,
+    "transferAllowedTime": 1763118000,
+    "transferAllowedTime_utc": "2025-11-14T11:00:00Z (past -> transfers OPEN)",
+    "ETA_graceperiod": 0,
+    "areTransfersAllowed": true,
+    "sharedDecimals": 6,
+    "decimalConversionRate": 1000000000000,
+    "deploy_block": 66196536,
+    "deploy_ts_utc": "2025-10-28T12:04:15Z",
+    "runtime_codehash": "0x3db252c719f84a07c25453e236f371e2a9428a7fb97e113b869c8d961d02cee2"
+  },
+  "twin_ethereum": {
+    "address": "0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9",
+    "totalSupply_ETH": 909275654.5298,
+    "supplyAllChains_counter": 999434944.2402,
+    "owner": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+    "multisig": "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+    "deployer": "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+    "runtime_codehash": "0xa4caf0e04c0e86270a618e27668cb67e79d580ef6abb86bdc5d4de8909ef4657",
+    "source_identical_to_bsc_target": true,
+    "note": "Same address on Ethereum mainnet; the ONLY configured LayerZero peer (eid 30101). Source tree byte-identical to BSC target; runtime codehash differs only in trailing compiler-metadata (CBOR) bytes."
+  },
+  "cross_chain_conservation_snapshot": {
+    "bsc_totalSupply": 90724345.4702,
+    "eth_totalSupply": 909275654.5298,
+    "sum_two_chains": 1000000000.0,
+    "MAX_SUPPLY": 1000000000.0,
+    "note": "Real circulating (BSC+ETH) ~1.0B ~= cap. But supplyAllChains counters are set independently per chain (BSC 990.2M, ETH 999.4M) and are decoupled from real balances; owner can reset either via syncSupplyAllChains."
+  }
+}

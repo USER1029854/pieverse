@@ -1,0 +1,17 @@
+{
+  "address": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+  "chainid": 1,
+  "ContractName": "SafeProxy",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "Default",
+  "LicenseType": "",
+  "Proxy": "1",
+  "Implementation": "0x41675c099f32341bf84bfc5382af534df5c7461a",
+  "ConstructorArguments": "",
+  "EvmVersion": "Default",
+  "files": [
+    "contracts/proxies/SafeProxy.sol"
+  ]
+}

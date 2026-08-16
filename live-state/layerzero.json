@@ -1,0 +1,65 @@
+{
+  "_as_of": {
+    "bsc_block": 116226412,
+    "bsc_block_timestamp": 1786862599,
+    "captured_utc": "2026-08-16"
+  },
+  "endpoint": "0x1a44076050125825900e736c501f859c50fE728c (canonical LayerZero V2 EndpointV2)",
+  "local_eid": 30102,
+  "configured_peers": {
+    "30101 (Ethereum)": "0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9 (the ETH twin)"
+  },
+  "libraries": {
+    "send_library": "0x9F8C645f2D0b2159767Bd6E0839DE4BE49e823DE",
+    "send_is_default": false,
+    "receive_library": "0xB217266c3A98C8B2709Ee26836C98cf12f6cCEC1",
+    "receive_is_default": false,
+    "note": "Explicitly pinned by owner but equal to endpoint defaults (SendUln302 / ReceiveUln302)."
+  },
+  "mint_delivery_path_ETH_to_BSC": {
+    "receive_library": "0xB217266c3A98C8B2709Ee26836C98cf12f6cCEC1",
+    "required_DVNs": [
+      "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+      "0xfD6865c841c2d64565562fCc7e05e619A30615f0"
+    ],
+    "requiredDVNCount": 2,
+    "optionalDVNCount": 0,
+    "confirmations": 15,
+    "meaning": "For a message from the ETH peer to be committed and delivered (=> _credit => _mint on BSC), BOTH required DVNs must attest. No optional DVNs."
+  },
+  "send_path_BSC_to_ETH": {
+    "send_library": "0x9F8C645f2D0b2159767Bd6E0839DE4BE49e823DE",
+    "required_DVNs": [
+      "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc",
+      "0xfD6865c841c2d64565562fCc7e05e619A30615f0"
+    ],
+    "confirmations": 64,
+    "executor": "0x3ebD570ed38B1b3b4BC886999fcF507e9D584859",
+    "maxMessageSize": 10000
+  },
+  "DVNs": {
+    "0xD56e4eAb23cb81f43168F9F45211Eb027b9aC7cc": {
+      "contract": "VerifierNetwork",
+      "quorum": 2,
+      "signerSize": 3,
+      "offchain": "2-of-3 off-chain signer set attests messages"
+    },
+    "0xfD6865c841c2d64565562fCc7e05e619A30615f0": {
+      "contract": "DVN (LayerZero Labs)",
+      "quorum": 2,
+      "signerSize": 3,
+      "offchain": "2-of-3 off-chain signer set attests messages"
+    }
+  },
+  "executor": {
+    "proxy": "0x3ebD570ed38B1b3b4BC886999fcF507e9D584859",
+    "impl": "0x43C672dC0Dd3c9f7a841a2712ec8D4A9c22dDda2",
+    "proxy_admin": "0xA3802E7599409e709eDcCF63FE5eA4A5A02A2d57"
+  },
+  "infra_controllers": {
+    "endpoint/sendlib/recvlib owner": "0xEFACCEc3B9661b5ff62418243c013f2F58Ce1350 (LayerZero)",
+    "executor proxy admin": "0xA3802E7599409e709eDcCF63FE5eA4A5A02A2d57",
+    "DVN role admin": "AccessControl (DEFAULT_ADMIN_ROLE / setSigner / setQuorum) \u2014 LayerZero/DVN-operator controlled",
+    "note": "All LayerZero infrastructure is canonical and LayerZero-controlled. Its upgrade/governance authorities are named here but treated as a shared-infrastructure boundary (not recursed into)."
+  }
+}

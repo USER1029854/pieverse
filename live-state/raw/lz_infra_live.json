@@ -1,0 +1,52 @@
+{
+  "executor": {
+    "proxy": "0x3ebD570ed38B1b3b4BC886999fcF507e9D584859",
+    "impl": "0x43C672dC0Dd3c9f7a841a2712ec8D4A9c22dDda2",
+    "admin": "0xA3802E7599409e709eDcCF63FE5eA4A5A02A2d57"
+  },
+  "endpoint": {
+    "owner": "0xEFACCEc3B9661b5ff62418243c013f2F58Ce1350"
+  },
+  "sendLib": {
+    "owner": "0xEFACCEc3B9661b5ff62418243c013f2F58Ce1350"
+  },
+  "recvLib": {
+    "owner": "0xEFACCEc3B9661b5ff62418243c013f2F58Ce1350"
+  },
+  "DVN1_VerifierNetwork": {
+    "owner": null,
+    "relevant_getters": [
+      "DEFAULT_ADMIN_ROLE",
+      "getRoleAdmin",
+      "grantRole",
+      "hasRole",
+      "quorum",
+      "quorumChangeAdmin",
+      "renounceRole",
+      "revokeRole",
+      "setQuorum",
+      "setSigner",
+      "signerSize",
+      "signers"
+    ],
+    "quorum": 2
+  },
+  "DVN2_DVN": {
+    "owner": null,
+    "relevant_getters": [
+      "DEFAULT_ADMIN_ROLE",
+      "getRoleAdmin",
+      "grantRole",
+      "hasRole",
+      "quorum",
+      "quorumChangeAdmin",
+      "renounceRole",
+      "revokeRole",
+      "setQuorum",
+      "setSigner",
+      "signerSize",
+      "signers"
+    ],
+    "quorum": 2
+  }
+}

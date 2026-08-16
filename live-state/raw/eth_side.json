@@ -1,0 +1,141 @@
+{
+  "eth_twin": "0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9",
+  "has_code_on_eth": true,
+  "eth_codehash": "0xa4caf0e04c0e86270a618e27668cb67e79d580ef6abb86bdc5d4de8909ef4657",
+  "core": {
+    "name": "Pieverse Token",
+    "symbol": "PIEVERSE",
+    "decimals": 18,
+    "totalSupply": 909275654529768000000000000,
+    "supplyAllChains": 999434944240237000000000000,
+    "MAX_SUPPLY": 1000000000000000000000000000,
+    "transferAllowedTime": 1763118000,
+    "ETA": 0,
+    "owner": "0x1B24eea1585375ab78efA5baAF4111B83bdCae2c",
+    "multisig": "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+    "endpoint": "0x1a44076050125825900e736c501f859c50fE728c",
+    "areTransfersAllowed": true
+  },
+  "eth_peers": {
+    "30102": {
+      "name": "BSC",
+      "addr": "0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9"
+    }
+  },
+  "eth_source_name": "PieverseOFT",
+  "eth_source_compiler": "v0.8.25+commit.b61c2a91",
+  "eth_verified": true,
+  "eth_deployer": "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+  "eth_creation_tx": "0x3346b556cd7e70820e7838e06f683d34f43c7f383c14f75b67601720ca99345a",
+  "eth_logs": {
+    "MinterUpdated(address,bool)": [
+      {
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "topics": [
+          "0xb21afb9ce9be0a676f8f317ff0ca072fb89a4f8ce2d1b6fe80f8755c14f1cb19",
+          "0x0000000000000000000000007a37945bf6c4a3a9454c4c808080ba6063304590"
+        ],
+        "block": 23847050,
+        "tx": "0x90a541811bf186043634faeb7bb3d1793e763fb87e7f5b7de0d67ea535c8757d"
+      }
+    ],
+    "OwnershipTransferred(address,address)": [
+      {
+        "data": "0x",
+        "topics": [
+          "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+          "0x0000000000000000000000000000000000000000000000000000000000000000",
+          "0x0000000000000000000000007a37945bf6c4a3a9454c4c808080ba6063304590"
+        ],
+        "block": 23679919,
+        "tx": "0x3346b556cd7e70820e7838e06f683d34f43c7f383c14f75b67601720ca99345a"
+      },
+      {
+        "data": "0x",
+        "topics": [
+          "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+          "0x0000000000000000000000007a37945bf6c4a3a9454c4c808080ba6063304590",
+          "0x0000000000000000000000001b24eea1585375ab78efa5baaf4111b83bdcae2c"
+        ],
+        "block": 23789421,
+        "tx": "0x2c313c69dee25edbc9abdf4e8fe442b67a2c607a165145cd3b30732146a300ad"
+      }
+    ],
+    "WhitelistUpdated(address,bool)": [
+      {
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "topics": [
+          "0xf93f9a76c1bf3444d22400a00cb9fe990e6abe9dbb333fda48859cfee864543d",
+          "0x00000000000000000000000089dfdc3990308c07fc095a7a6b5de78b977f95fd"
+        ],
+        "block": 23789127,
+        "tx": "0x8bdc437dd810466e8a65938eb14a9cc29182e789939bb55092456c779ec96918"
+      },
+      {
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "topics": [
+          "0xf93f9a76c1bf3444d22400a00cb9fe990e6abe9dbb333fda48859cfee864543d",
+          "0x0000000000000000000000002f943ee1dd4b4afb07320ca5765b4616c1ff7a87"
+        ],
+        "block": 23790726,
+        "tx": "0xb99e4134951a3233a112051f8d77a35217dfc433a93494965a94d8decc69b1ab"
+      },
+      {
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "topics": [
+          "0xf93f9a76c1bf3444d22400a00cb9fe990e6abe9dbb333fda48859cfee864543d",
+          "0x000000000000000000000000060566618a3f64fcb52c5fa20ed56ae0bbf2e934"
+        ],
+        "block": 23796665,
+        "tx": "0x032458ac084db35c73acfd9544eb0e29ecc08ad5f514a872e63e03330766f15d"
+      },
+      {
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "topics": [
+          "0xf93f9a76c1bf3444d22400a00cb9fe990e6abe9dbb333fda48859cfee864543d",
+          "0x00000000000000000000000050f9577d9244f3aec272caa0d708a4d085a426aa"
+        ],
+        "block": 23796669,
+        "tx": "0x66eaa1304182b798f8c4b1d0cfba385049859818f69e5a6a7cbacb5628653917"
+      },
+      {
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "topics": [
+          "0xf93f9a76c1bf3444d22400a00cb9fe990e6abe9dbb333fda48859cfee864543d",
+          "0x000000000000000000000000bbd5c1a40fafaea7a00d23d2f8be68aa7a767989"
+        ],
+        "block": 23796921,
+        "tx": "0x5668d1ca73d177643a5157f0cb25f006f4ce13af0a6d2aae14a69a84f139b0ab"
+      },
+      {
+        "data": "0x0000000000000000000000000000000000000000000000000000000000000001",
+        "topics": [
+          "0xf93f9a76c1bf3444d22400a00cb9fe990e6abe9dbb333fda48859cfee864543d",
+          "0x00000000000000000000000014633f20ad9889eefe90d3362502ac50db7dd4ad"
+        ],
+        "block": 23796921,
+        "tx": "0x7fef7384de8edaa09f0644a314e0784dab5d683623a1c112454b121d152f9bc0"
+      }
+    ],
+    "PeerSet(uint32,bytes32)": [
+      {
+        "data": "0x00000000000000000000000000000000000000000000000000000000000075960000000000000000000000000e63b9c287e32a05e6b9ab8ee8df88a2760225a9",
+        "topics": [
+          "0x238399d427b947898edb290f5ff0f9109849b1c3ba196a42e35f00c50a54b98b"
+        ],
+        "block": 23680250,
+        "tx": "0xf4d22092c4017776adcc01a2e425e8feac176550e32daf0c989230d5ff2c375f"
+      }
+    ],
+    "TransferAllowedTimeUpdated(uint256)": [
+      {
+        "data": "0x0000000000000000000000000000000000000000000000000000000069170bb0",
+        "topics": [
+          "0x663cf44ed6e3908865d90558c28a169e81a4448ae75d64f35b472f9c9b1699e3"
+        ],
+        "block": 23790836,
+        "tx": "0xdc8fa8de195d2bb7343d2b6a673ae904f0f124a7de4ab483e03ad675c8e6c660"
+      }
+    ]
+  }
+}
