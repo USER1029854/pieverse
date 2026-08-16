@@ -259,3 +259,26 @@ Every reached contract, where its code lives, and its direction in the graph. Ma
 **Graph size:** 17 distinct contracts (13 BSC + 3 ETH + 1 twin address shared). This is small because
 the target genuinely reaches little: one bespoke file over stock bases, one LayerZero endpoint, one
 peer, two Safes. That is the complete graph — not a truncation.
+
+---
+
+## 8. Scoping note — the trading pool (value venue, not a graph node)
+
+The token trades in a **PancakeSwap Infinity CL** pool (~$1.86M liquidity per the discovery step).
+It is recorded here because it is where the mapped mint authority's **value-at-risk is realized** —
+the owner Safe can `setMinter`→`mint` (after `syncSupplyAllChains` re-opens headroom) and sell into
+this pool — **but the pool is deliberately *not* a node in the trust graph**, for two concrete
+reasons:
+
+1. **The token's code never references it** — no downstream edge. `PieverseOFT` stores/reads/calls no
+   AMM, router, or pool address (only its LayerZero endpoint and the `multisig`). Nothing to follow.
+2. **The pool has no power over the token** — no upstream edge. It cannot mint, pause, or reconfigure
+   the token; it is an ordinary holder. "What can drain the pool" resolves entirely to authorities
+   already mapped in §4 (the mint powers), not to any pool-side contract.
+
+PancakeSwap Infinity is moreover a **canonical singleton-`PoolManager` AMM**: individual pools are
+not standalone token-holding contracts but internal accounting inside the shared manager, so there is
+no per-pool contract to save and no on-chain "pool balance" to reconcile against a claim beyond the
+off-chain liquidity figure already provided. Mapping PancakeSwap's canonical contract suite would be
+scope unrelated to *this token's* trust graph. Flagged here so the omission is a stated boundary, not
+a silent gap (see also UNRESOLVED, "Not unresolved").

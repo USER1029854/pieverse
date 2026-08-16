@@ -116,3 +116,7 @@ completeness; low safety impact.
 - **Bases are not doctored** — see INTEGRITY.md (39/39 library files byte-identical to real upstream).
 - **Deployer identity** — `0x7a37945bF6c4a3A9454c4c808080Ba6063304590` (from the free ETH creation
   record; the same EOA deployed both twins and is a signer on every Safe).
+- **The PancakeSwap trading pool is intentionally out-of-graph** — it is a value venue, not a
+  dependency or authority of the token (the token's code never references it; it holds no power over
+  the token). "What can drain it" reduces to the mint authorities already mapped. See MAP.md §8 for
+  the full reasoning; this is a stated scoping boundary, not an unresolved item.
