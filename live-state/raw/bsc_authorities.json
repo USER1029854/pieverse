@@ -1,0 +1,26 @@
+{
+  "bsc_codehash": "0x3db252c719f84a07c25453e236f371e2a9428a7fb97e113b869c8d961d02cee2",
+  "bsc_code_len": 15144,
+  "bsc_deploy_block": 66196536,
+  "bsc_deploy_ts": 1761648255,
+  "bsc_isMinter": {
+    "deployer_0x7a37": false,
+    "eth_owner_0x1B24": false,
+    "bsc_owner_safe": false,
+    "bsc_multisig_safe": false,
+    "signer_0772": false,
+    "signer_48b8": false
+  },
+  "bsc_isWhitelisted": {
+    "deployer_0x7a37": true,
+    "eth_owner_0x1B24": false,
+    "bsc_owner_safe": false,
+    "bsc_multisig_safe": false,
+    "signer_0772": false,
+    "signer_48b8": false
+  },
+  "eth_owner_0x1B24_is_contract": true,
+  "eth_owner_0x1B24_codelen": 171,
+  "eth_owner_0x1B24_name": "SafeProxy",
+  "eth_owner_0x1B24_impl_field": "0x41675c099f32341bf84bfc5382af534df5c7461a"
+}

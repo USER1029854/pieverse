@@ -1,0 +1,47 @@
+{
+  "target": "0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9",
+  "core": {
+    "name": "Pieverse Token",
+    "symbol": "PIEVERSE",
+    "decimals": 18,
+    "totalSupply": 90724345470232000000000000,
+    "MAX_SUPPLY": 1000000000000000000000000000,
+    "supplyAllChains": 990165658941985000000000000,
+    "transferAllowedTime": 1763118000,
+    "ETA": 0,
+    "areTransfersAllowed": true,
+    "owner": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+    "multisig": "0xFA990268D84EC8C4ee792B15E607C872168482Fb",
+    "endpoint": "0x1a44076050125825900e736c501f859c50fE728c",
+    "token": "0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9",
+    "approvalRequired": false,
+    "oftVersion": [
+      "02e49c2c",
+      1
+    ],
+    "decimalConversionRate": 1000000000000,
+    "sharedDecimals": 6
+  },
+  "creation_raw": [],
+  "isMinter": {
+    "owner:0xd18d0d81b640ec77dAda51eA2178659e835caaa5": false,
+    "multisig:0xFA990268D84EC8C4ee792B15E607C872168482Fb": false,
+    "endpoint:0x1a44076050125825900e736c501f859c50fE728c": false,
+    "zero:0x0000000000000000000000000000000000000000": false,
+    "self:0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9": false
+  },
+  "isWhitelisted": {
+    "owner:0xd18d0d81b640ec77dAda51eA2178659e835caaa5": false,
+    "multisig:0xFA990268D84EC8C4ee792B15E607C872168482Fb": false,
+    "endpoint:0x1a44076050125825900e736c501f859c50fE728c": false,
+    "zero:0x0000000000000000000000000000000000000000": false,
+    "self:0x0E63B9C287E32A05E6b9AB8ee8dF88A2760225A9": false
+  },
+  "endpoint_info": {
+    "address": "0x1a44076050125825900e736c501f859c50fE728c",
+    "eid": 30102,
+    "delegate_of_target": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5"
+  },
+  "peerset_events": [],
+  "current_peers": {}
+}

@@ -1,0 +1,13 @@
+{
+  "VERSION": "1.4.1",
+  "threshold": 2,
+  "nonce": 4,
+  "owners": [
+    "0x7a37945bF6c4a3A9454c4c808080Ba6063304590",
+    "0x48b87B0da8d15b28169728C9B888aE2641C2f1e9",
+    "0x07720CF13045b1DeF2Ab68f5CC2f8534bf433F61"
+  ],
+  "modules": [],
+  "guard": null,
+  "singleton": "0x41675C099F32341bf84BFc5382aF534df5C7461a"
+}

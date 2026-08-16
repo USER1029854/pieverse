@@ -1,0 +1,24 @@
+{
+  "address": "0x3ebD570ed38B1b3b4BC886999fcF507e9D584859",
+  "chainid": 56,
+  "ContractName": "OptimizedTransparentUpgradeableProxy",
+  "CompilerVersion": "v0.8.10+commit.fc410830",
+  "OptimizationUsed": "1",
+  "Runs": "999999",
+  "EVMVersion": "Default",
+  "LicenseType": "MIT",
+  "Proxy": "1",
+  "Implementation": "0x43c672dc0dd3c9f7a841a2712ec8d4a9c22ddda2",
+  "ConstructorArguments": "",
+  "EvmVersion": "Default",
+  "files": [
+    "solc_0.8/openzeppelin/interfaces/draft-IERC1822.sol",
+    "solc_0.8/openzeppelin/proxy/ERC1967/ERC1967Proxy.sol",
+    "solc_0.8/openzeppelin/proxy/ERC1967/ERC1967Upgrade.sol",
+    "solc_0.8/openzeppelin/proxy/Proxy.sol",
+    "solc_0.8/openzeppelin/proxy/beacon/IBeacon.sol",
+    "solc_0.8/openzeppelin/utils/Address.sol",
+    "solc_0.8/openzeppelin/utils/StorageSlot.sol",
+    "solc_0.8/proxy/OptimizedTransparentUpgradeableProxy.sol"
+  ]
+}

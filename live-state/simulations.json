@@ -1,0 +1,137 @@
+{
+  "_legend_custom_error_selectors": {
+    "0x118cdaa7": "OwnableUnauthorizedAccount(address)",
+    "0xe450d38c": "ERC20InsufficientBalance(address,uint256,uint256)"
+  },
+  "_method": "Each row is an eth_call from the given address against live BSC state (block ~116226412). SUCCESS means the guard admits the caller (state change would occur); REVERT shows the on-chain rejection reason. Privileged rows use the real owner/multisig Safe addresses as from.",
+  "cases": [
+    {
+      "case": "mint from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "mint(address,uint256)",
+      "expectation": "expect revert: Not authorized to mint",
+      "result": "REVERT",
+      "revert_reason": "Error(string): Not authorized to mint"
+    },
+    {
+      "case": "setMinter from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "setMinter(address)",
+      "expectation": "expect revert: Ownable",
+      "result": "REVERT",
+      "revert_reason": "custom_error_selector:0x118cdaa7"
+    },
+    {
+      "case": "syncSupplyAllChains(0) from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "syncSupplyAllChains(uint256)",
+      "expectation": "expect revert: Ownable",
+      "result": "REVERT",
+      "revert_reason": "custom_error_selector:0x118cdaa7"
+    },
+    {
+      "case": "setWhitelisted from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "setWhitelisted(address)",
+      "expectation": "expect revert: Only multisig",
+      "result": "REVERT",
+      "revert_reason": "Error(string): Only multisig can manage whitelist"
+    },
+    {
+      "case": "setTransferAllowedTime from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "setTransferAllowedTime(uint256)",
+      "expectation": "expect revert: Only multisig",
+      "result": "REVERT",
+      "revert_reason": "Error(string): Only multisig can set transfer time"
+    },
+    {
+      "case": "setPeer from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "setPeer(uint32,bytes32)",
+      "expectation": "expect revert: Ownable",
+      "result": "REVERT",
+      "revert_reason": "custom_error_selector:0x118cdaa7"
+    },
+    {
+      "case": "setDelegate from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "setDelegate(address)",
+      "expectation": "expect revert: Ownable",
+      "result": "REVERT",
+      "revert_reason": "custom_error_selector:0x118cdaa7"
+    },
+    {
+      "case": "transferOwnership from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "transferOwnership(address)",
+      "expectation": "expect revert: Ownable",
+      "result": "REVERT",
+      "revert_reason": "custom_error_selector:0x118cdaa7"
+    },
+    {
+      "case": "renounceOwnership from UNPRIV",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "renounceOwnership()",
+      "expectation": "expect revert: Ownable",
+      "result": "REVERT",
+      "revert_reason": "custom_error_selector:0x118cdaa7"
+    },
+    {
+      "case": "transfer 1e18 from UNPRIV(0 bal)",
+      "from": "0x1111111111111111111111111111111111111111",
+      "call": "transfer(address,uint256)",
+      "expectation": "expect revert: insufficient balance",
+      "result": "REVERT",
+      "revert_reason": "custom_error_selector:0xe450d38c"
+    },
+    {
+      "case": "syncSupplyAllChains(0) from OWNER Safe",
+      "from": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+      "call": "syncSupplyAllChains(uint256)",
+      "expectation": "DEFECT CHECK: expect SUCCESS -> cap protection resettable",
+      "result": "SUCCESS",
+      "revert_reason": null
+    },
+    {
+      "case": "setMinter(UNPRIV) from OWNER Safe",
+      "from": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+      "call": "setMinter(address)",
+      "expectation": "expect SUCCESS -> owner can grant mint at will",
+      "result": "SUCCESS",
+      "revert_reason": null
+    },
+    {
+      "case": "mint from OWNER Safe (not a minter)",
+      "from": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+      "call": "mint(address,uint256)",
+      "expectation": "expect revert: owner is not currently a minter",
+      "result": "REVERT",
+      "revert_reason": "Error(string): Not authorized to mint"
+    },
+    {
+      "case": "setPeer from OWNER Safe",
+      "from": "0xd18d0d81b640ec77dAda51eA2178659e835caaa5",
+      "call": "setPeer(uint32,bytes32)",
+      "expectation": "expect SUCCESS -> owner controls trusted peer",
+      "result": "SUCCESS",
+      "revert_reason": null
+    },
+    {
+      "case": "setWhitelisted(UNPRIV) from MULTISIG Safe",
+      "from": "0xFA990268D84EC8C4ee792B15E607C872168482Fb",
+      "call": "setWhitelisted(address)",
+      "expectation": "expect SUCCESS -> multisig controls whitelist",
+      "result": "SUCCESS",
+      "revert_reason": null
+    },
+    {
+      "case": "setMinter from MULTISIG Safe",
+      "from": "0xFA990268D84EC8C4ee792B15E607C872168482Fb",
+      "call": "setMinter(address)",
+      "expectation": "expect revert: multisig is NOT owner",
+      "result": "REVERT",
+      "revert_reason": "custom_error_selector:0x118cdaa7"
+    }
+  ]
+}

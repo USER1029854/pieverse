@@ -1,0 +1,259 @@
+{
+  "method": "CRLF+trailing-whitespace-normalized sha256, bundled-in-source-tree vs REAL upstream (GitHub raw), not vs a project-supplied copy.",
+  "sets": [
+    {
+      "name": "OpenZeppelin v5.4.0",
+      "file_count": 11,
+      "mismatches": 0,
+      "entries": [
+        {
+          "file": "access/Ownable.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "38578bd71c0a909840e67202db527cc6b4e6b437e0f39f0c909da32c1e30cb81"
+        },
+        {
+          "file": "interfaces/IERC1363.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "9c3a75a925a6dac9e88b03cddc58d42fe3131b0aaaad84408521f3f7af2f991b"
+        },
+        {
+          "file": "interfaces/IERC165.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "dfb3f56fa928a7c6cae41a7ce2c86b9210fa18d33fa26389099d66a0fa790368"
+        },
+        {
+          "file": "interfaces/IERC20.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "0158e2d3e0e28bedd99eec13dcf1a8aa3a70a5b7e4bb2ad709609c95fcc740d1"
+        },
+        {
+          "file": "interfaces/draft-IERC6093.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "df936240c9a5d342582cbda70dd773b1c1d0e0dda3042b1c17b902ef0c36827b"
+        },
+        {
+          "file": "token/ERC20/ERC20.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "9f906af4cba6e7e091dc12d45e6687e1239cf82d17678198424250fd64ab96bd"
+        },
+        {
+          "file": "token/ERC20/IERC20.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c"
+        },
+        {
+          "file": "token/ERC20/extensions/IERC20Metadata.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "0b7132f17d14d1d84b41b0bb429be62dafdff00fd3470f68724d8018eb07f57a"
+        },
+        {
+          "file": "token/ERC20/utils/SafeERC20.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "ac1fd9fa99b194a8db8dfa9ae8e3ff44feaa8f16668241fd2b66ae8b47d7c082"
+        },
+        {
+          "file": "utils/Context.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6"
+        },
+        {
+          "file": "utils/introspection/IERC165.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "9055c2994b37dea1a41b7b7926dcb510f05dbe2540b0aafc5fbee9558fffd0ca"
+        }
+      ]
+    },
+    {
+      "name": "LayerZero devtools (main)",
+      "file_count": 18,
+      "mismatches": 0,
+      "entries": [
+        {
+          "file": "packages/oapp-evm/contracts/oapp/OApp.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "92b191c937374b6e76686245b7b98eb3bc0bfacff4d54b279b7ecf1321878e04"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/oapp/OAppCore.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "b0a3e30618f5d4c71732a2048d7c2928be399508d6ec622c9345915c92b3dd0a"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/oapp/OAppReceiver.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "8d1dd4a6a74c3d9704a078e6404dcf7aab688b750ea64e8331f873e253862bc0"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/oapp/OAppSender.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "276f5d551ae7e478fb0c56002acf5476e628748c1f5ba0d63ea051e93813a137"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/oapp/interfaces/IOAppCore.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "041dd35f0a4a22425614414c05cd5aae6ce7e4b5b86b0350045e57c0ed3cbf1b"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/oapp/interfaces/IOAppMsgInspector.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "5bb1fd1038c648bff4e9c7b88f322c5cde41d355f03090ad1ec46f6712f09c4e"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/oapp/interfaces/IOAppOptionsType3.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "c14d4f013045452583eae3baf14743e0628e24c146c3beea5a10b992b1171756"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/oapp/interfaces/IOAppReceiver.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "da4aff9322961c648e2221f7df203a44b375a397f2548b74679b3e9d0ae9addd"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/oapp/libs/OAppOptionsType3.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "7414ab6a173705ac741772684d2bda00a0ed044c5e9faa3339a2dfe10ec867f3"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/precrime/OAppPreCrimeSimulator.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "b0fcd1e2da22197e21ff13a350ac9d0a7f7e5e8bb1528c5d9860a3b820f555f9"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/precrime/interfaces/IOAppPreCrimeSimulator.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "2db19c9641e81e5366c268c40506db56ee5434b5c874cffe02fb1e18034a9285"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/precrime/interfaces/IPreCrime.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "25a8f3b9257ed4f65fca276f7631cca3ead87c2f17c837e6eee90c8835433380"
+        },
+        {
+          "file": "packages/oapp-evm/contracts/precrime/libs/Packet.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "b95b1e7f7470306f41da606d0984b9384d2134fc19ee814d7d9f98c613836745"
+        },
+        {
+          "file": "packages/oft-evm/contracts/OFT.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "6f7e6b7d514cd2be4e6e5fa0827706289882a62c496786c9c08d5560e1c52415"
+        },
+        {
+          "file": "packages/oft-evm/contracts/OFTCore.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "5279e6c361b133d057aed94e17f538567cf3d3bc36ca252779b3e013d339e8f1"
+        },
+        {
+          "file": "packages/oft-evm/contracts/interfaces/IOFT.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "560266d2a54174fdb45cfc792e1fd8f6d215b39d8046df08b11c554c8ee292c2"
+        },
+        {
+          "file": "packages/oft-evm/contracts/libs/OFTComposeMsgCodec.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "c1fe5b84aa7fdc9b5480174db9d46baa241edc7a1cc63a93a827e16b7dc21fc8"
+        },
+        {
+          "file": "packages/oft-evm/contracts/libs/OFTMsgCodec.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "3e6dfff6595f8af1c1618a80e30efd16f117652e1fd73ffb1f6795dcc443d658"
+        }
+      ]
+    },
+    {
+      "name": "LayerZero-v2 protocol (main)",
+      "file_count": 10,
+      "mismatches": 0,
+      "entries": [
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/interfaces/ILayerZeroEndpointV2.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "a88fb702b371527c3791d7e5c168c1157d39021ed29b51e627e02973e6a740e0"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/interfaces/ILayerZeroReceiver.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "24e4add7dd95a72dad23e26c4fadfc1b6ce63148e0c7f4d6ad5dfaeda79db3e7"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/interfaces/IMessageLib.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "7a5733cf68663e1a924c5237adfdad5522a063e2214a81a7ca932242dc45481b"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/interfaces/IMessageLibManager.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "c648091e7cb079cb95778becfff1a813e901fdc07124153ba731a7d9daa29b40"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/interfaces/IMessagingChannel.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "9d0100f7cede83d5a4f6c9e03d6bfd24f861e9331b298ca4c73f99b161c718d5"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/interfaces/IMessagingComposer.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "5e7e5a47a477dcf05c034d5135bf6516119af881ea78d586805eee0ad5ab6b12"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/interfaces/IMessagingContext.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "b7f081828b8d0d206833953ebd73101bb28ac62541e7e8365fddc38eb440a92a"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/interfaces/ISendLib.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "816acb88e015f130be9811b4e8efda8d829830ead2f009eb5a9444137af301b5"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/libs/AddressCast.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "e48211bfba874d0ce5c3b1fc4e4aac67450ac9539a75e814807745181d04e7dd"
+        },
+        {
+          "file": "packages/layerzero-v2/evm/protocol/contracts/messagelib/libs/PacketV1Codec.sol",
+          "status": "IDENTICAL",
+          "local_sha256_norm": "ed105f6e0e1ac7ef92b582e30d0d55d260cdcd6ca63057cd866f4c019c069b44"
+        }
+      ]
+    }
+  ],
+  "deployed_infra_canonicality": [
+    {
+      "address": "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762",
+      "expected": "canonical Gnosis SafeL2 v1.4.1 singleton",
+      "match": true,
+      "basis": "deterministic Safe deployment address; Etherscan-verified name SafeL2, VERSION()=1.4.1"
+    },
+    {
+      "address": "0x41675C099F32341bf84BFc5382aF534df5C7461a",
+      "expected": "canonical Gnosis Safe v1.4.1 (non-L2) singleton",
+      "match": true,
+      "basis": "deterministic Safe deployment; ETH owner Safe singleton, VERSION()=1.4.1"
+    },
+    {
+      "address": "0xfd0732Dc9E303f09fCEf3a7388Ad10A83459Ec99",
+      "expected": "canonical Safe v1.4.1 CompatibilityFallbackHandler",
+      "match": true,
+      "basis": "deterministic Safe deployment; fallback handler on both BSC safes"
+    },
+    {
+      "address": "0x1a44076050125825900e736c501f859c50fE728c",
+      "expected": "canonical LayerZero V2 EndpointV2 (all EVM chains)",
+      "match": true,
+      "basis": "Etherscan-verified EndpointV2; eid()=30102"
+    },
+    {
+      "address": "0x9F8C645f2D0b2159767Bd6E0839DE4BE49e823DE",
+      "expected": "canonical LayerZero SendUln302 (BSC)",
+      "match": true,
+      "basis": "== endpoint.defaultSendLibrary(30101)"
+    },
+    {
+      "address": "0xB217266c3A98C8B2709Ee26836C98cf12f6cCEC1",
+      "expected": "canonical LayerZero ReceiveUln302 (BSC)",
+      "match": true,
+      "basis": "== endpoint.defaultReceiveLibrary(30101)"
+    }
+  ]
+}

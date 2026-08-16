@@ -1,0 +1,33 @@
+{
+  "address": "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762",
+  "chainid": 56,
+  "ContractName": "SafeL2",
+  "CompilerVersion": "v0.7.6+commit.7338295f",
+  "OptimizationUsed": "0",
+  "Runs": "200",
+  "EVMVersion": "istanbul",
+  "LicenseType": "GNU LGPLv3",
+  "Proxy": "0",
+  "Implementation": "",
+  "ConstructorArguments": "",
+  "EvmVersion": "istanbul",
+  "files": [
+    "contracts/Safe.sol",
+    "contracts/SafeL2.sol",
+    "contracts/base/Executor.sol",
+    "contracts/base/FallbackManager.sol",
+    "contracts/base/GuardManager.sol",
+    "contracts/base/ModuleManager.sol",
+    "contracts/base/OwnerManager.sol",
+    "contracts/common/Enum.sol",
+    "contracts/common/NativeCurrencyPaymentFallback.sol",
+    "contracts/common/SecuredTokenTransfer.sol",
+    "contracts/common/SelfAuthorized.sol",
+    "contracts/common/SignatureDecoder.sol",
+    "contracts/common/Singleton.sol",
+    "contracts/common/StorageAccessible.sol",
+    "contracts/external/SafeMath.sol",
+    "contracts/interfaces/IERC165.sol",
+    "contracts/interfaces/ISignatureValidator.sol"
+  ]
+}
